@@ -18,7 +18,7 @@ class _MyHomeState extends State<HomeScreen> {
             // Background image
             Positioned.fill(
               child: Image.asset(
-                "assets/images/illoard.png",
+                "assets/images/billoard.jpg",
                 fit: BoxFit.cover,
               ),
             ),
@@ -32,7 +32,7 @@ class _MyHomeState extends State<HomeScreen> {
                     end: Alignment.bottomCenter,
                     colors: [
                       Colors.transparent,
-                      Colors.black,
+                      Colors.blueGrey,
                     ],
                   ),
                 ),
